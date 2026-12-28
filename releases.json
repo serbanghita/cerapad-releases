@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28T18:45:00Z",
+  "latest": {
+    "free": {
+      "macos": "1.4.0",
+      "windows": "1.4.0",
+      "linux": "1.4.0"
+    },
+    "pro": {
+      "macos": "1.3.3",
+      "windows": "1.3.3",
+      "linux": "1.4.0"
+    }
+  },
+  "releases": [
+    {
+      "version": "1.4.0",
+      "publishedAt": "2026-10-31",
+      "title": "CeraPad 1.4.0",
+      "releaseUrl": "https://github.com/serbanghita/cerapad-releases/releases/tag/v1.4.0",
+      "notes": [
+        "Added bold and italic text formatting (Cmd+B and Cmd+I on macOS, Ctrl+B and Ctrl+I on Windows and Linux).",
+        "Added the built-in CeraPhoto image editor for photos on the board.",
+        "Kept PNG images up to 2048px without re-encoding.",
+        "Reorganized the Shapes and lines flyout and made shape resizing consistent across all shapes."
+      ],
+      "downloads": {
+        "free": {
+          "macos": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.4.0/CeraPad-universal.dmg",
+            "sha256": "b456242df17c5ec26642014f754fe24854427bb9465e1449cc60b8a376cccf13",
+            "sizeBytes": 11245304
+          },
+          "windows": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.4.0/CeraPad-x64.exe",
+            "sha256": "29595da630d9632a509a4578b18164727225d2a3fe2e142b62858045d41d7dc1",
+            "sizeBytes": 11764736
+          },
+          "linux": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.4.0-linux/CeraPad-amd64.deb",
+            "sha256": "dc772f227f97ee4468be16aa290c990a612b3b5b992714d78d6dc1fff3095bb6",
+            "sizeBytes": 6129646
+          }
+        },
+        "pro": {
+          "linux": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.4.0-linux/CeraPad-Pro-amd64.deb",
+            "sha256": "c99c7c53fa7e0c30e50786cb0c86489a15094592034154b86746979fce5d4a4c",
+            "sizeBytes": 6660192
+          }
+        }
+      }
+    },
+    {
+      "version": "1.3.3",
+      "publishedAt": "2026-09-25",
+      "title": "CeraPad 1.3.3",
+      "releaseUrl": "https://github.com/serbanghita/cerapad-releases/releases/tag/v1.3.3",
+      "notes": [
+        "Added a classic toolbar style with short labels under each tool.",
+        "Added a startup splash screen so the window appears sooner.",
+        "Added stroke color and width presets to the Path tool and highlighted anchor points on hover.",
+        "Kept the board sharp after moving the window between displays or waking from sleep.",
+        "Fixed image drag-and-drop from Windows Explorer and clean exit when closing unsaved boards."
+      ],
+      "downloads": {
+        "free": {
+          "macos": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.3.3/CeraPad-universal.dmg",
+            "sha256": "9764d3eca93685c576976d36f97d0ebb9bceff0c56b93b7592543771fe5c869a",
+            "sizeBytes": 11077342
+          },
+          "windows": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.3.3/CeraPad-x64.exe",
+            "sha256": "abda2dc013e3160e9298a1c911d86fb053d16cf7feb5b5c16a08932ecab4f1d5",
+            "sizeBytes": 11675136
+          }
+        },
+        "pro": {
+          "macos": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.3.3/CeraPad-Pro-universal.dmg",
+            "sha256": "4199f2db8f28dda01fa8fd7591017e69b4bbe1e5d9fa30c39ab2bfb23464a2cc",
+            "sizeBytes": 11878483
+          },
+          "windows": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.3.3/CeraPad-Pro-x64.exe",
+            "sha256": "6c15ba6809707def5ceda0f4e4626cdf822cdc74efaf783174d4e18e571b570c",
+            "sizeBytes": 12703744
+          }
+        }
+      }
+    }
+  ]
+}
