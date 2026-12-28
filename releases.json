@@ -1,19 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:45:00Z",
+  "updatedAt": "2026-12-28T20:15:00Z",
   "latest": {
     "free": {
-      "macos": "1.4.0",
+      "macos": "1.5.0",
       "windows": "1.4.0",
       "linux": "1.4.0"
     },
     "pro": {
-      "macos": "1.3.3",
+      "macos": "1.5.0",
       "windows": "1.3.3",
       "linux": "1.4.0"
     }
   },
   "releases": [
+    {
+      "version": "1.5.0",
+      "publishedAt": "2026-12-28",
+      "title": "CeraPad (MacOS) 1.5.0",
+      "releaseUrl": "https://github.com/serbanghita/cerapad-releases/releases/tag/v1.5.0",
+      "notes": [
+        "Added opt-in automatic update checks and one-click in-place updates for direct-download builds.",
+        "Moved app menus to the native OS menu bar and updated the startup splash screen.",
+        "Added toolbar layout, size, style, icon shadow, and drag-to-reorder customization.",
+        "Added Settings split navigation and Auto-Save options.",
+        "Pro: added Antigravity CLI support alongside Claude Code and GitHub Copilot in the AI agent panel."
+      ],
+      "downloads": {
+        "free": {
+          "macos": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.0/CeraPad-universal.dmg",
+            "sha256": "43322ebcfea09d6725097caafc3c35a928dc674c52e3601a8d37d8869a29ef09",
+            "sizeBytes": 14877539
+          }
+        },
+        "pro": {
+          "macos": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.0/CeraPad-Pro-universal.dmg",
+            "sha256": "10ad3ff48416ddb238361f3c5dbd29119d58fe242b08d468da465b4b8ab8ae0b",
+            "sizeBytes": 15842434
+          }
+        }
+      }
+    },
     {
       "version": "1.4.0",
       "publishedAt": "2026-10-31",
