@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:07:00Z",
+  "updatedAt": "2026-12-29T19:16:00Z",
   "latest": {
     "free": {
       "macos": "1.5.1",
-      "windows": "1.4.0",
+      "windows": "1.5.1",
       "linux": "1.5.1"
     },
     "pro": {
       "macos": "1.5.1",
-      "windows": "1.3.3",
+      "windows": "1.5.1",
       "linux": "1.5.1"
     }
   },
@@ -17,11 +17,15 @@
     {
       "version": "1.5.1",
       "publishedAt": "2026-12-29",
-      "title": "CeraPad (MacOS) 1.5.1",
+      "title": "CeraPad 1.5.1",
       "releaseUrl": "https://github.com/serbanghita/cerapad-releases/releases/tag/v1.5.1",
       "notes": [
+        "Added opt-in automatic update checks and release notifications for direct-download builds.",
+        "Moved app menus to the native OS menu bar and updated the startup splash screen.",
+        "Added toolbar layout, size, style, icon shadow, and drag-to-reorder customization.",
+        "Added Settings split navigation and Auto-Save options.",
         "Updated the collaborative peer-lock overlay to corner brackets with a peer name tab and lock badge.",
-        "Included the latest engine and stability improvements."
+        "Pro: added Antigravity CLI support alongside Claude Code and GitHub Copilot in the AI agent panel."
       ],
       "downloads": {
         "free": {
@@ -29,6 +33,11 @@
             "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.1/CeraPad-universal.dmg",
             "sha256": "179cfdbd299f5f524c7d3ad5244965f6370aa255aadefe5d892f9e1ec8e741d9",
             "sizeBytes": 14970264
+          },
+          "windows": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.1/CeraPad-x64.exe",
+            "sha256": "03650a3b95cd0d135fef299568beae4706417bccba5acea78cce99b904fee82d",
+            "sizeBytes": 11982848
           },
           "linux": {
             "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.1-linux/CeraPad-amd64.deb",
@@ -41,6 +50,11 @@
             "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.1/CeraPad-Pro-universal.dmg",
             "sha256": "5b5054ddaa46a31a30669e45cd26e9da14c51c3dff82388ff97577b4c2b80e0f",
             "sizeBytes": 15839623
+          },
+          "windows": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.1/CeraPad-Pro-x64.exe",
+            "sha256": "4b0766bdff98dbdd1c4fb3b703e001214a18b05a853d9cbeee844f9d8cea9a14",
+            "sizeBytes": 13149696
           },
           "linux": {
             "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.1-linux/CeraPad-Pro-amd64.deb",
