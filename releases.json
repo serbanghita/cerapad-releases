@@ -1,19 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T19:16:00Z",
+  "updatedAt": "2026-12-31T01:12:00Z",
   "latest": {
     "free": {
       "macos": "1.5.1",
-      "windows": "1.5.1",
+      "windows": "1.5.2",
       "linux": "1.5.1"
     },
     "pro": {
       "macos": "1.5.1",
-      "windows": "1.5.1",
+      "windows": "1.5.2",
       "linux": "1.5.1"
     }
   },
   "releases": [
+    {
+      "version": "1.5.2",
+      "publishedAt": "2026-12-31",
+      "title": "CeraPad (Win) 1.5.2",
+      "releaseUrl": "https://github.com/serbanghita/cerapad-releases/releases/tag/v1.5.2",
+      "notes": [
+        "Added dedicated handle rotation for basic shapes on the whiteboard.",
+        "Added file path display and quick actions in the bottom status bar.",
+        "Pro: added configurable AI agent idle and wall-clock timeouts in Settings.",
+        "Pro: rendered inline and block LaTeX formulas in the AI agent panel.",
+        "Pro: fixed Antigravity CLI hook loading on Windows."
+      ],
+      "downloads": {
+        "free": {
+          "windows": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.2/CeraPad-x64.exe",
+            "sha256": "97e90555b48944a6f1b65c58c154ccb9848bcafba0344e27c03dfdc103b739bb",
+            "sizeBytes": 12002304
+          }
+        },
+        "pro": {
+          "windows": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.2/CeraPad-Pro-x64.exe",
+            "sha256": "50ceea5b432f2d7e96ba5c6d8d40468f7964783cd0284272b20cd6beb0dfa4b9",
+            "sizeBytes": 13236224
+          }
+        }
+      }
+    },
     {
       "version": "1.5.1",
       "publishedAt": "2026-12-29",
