@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T01:12:00Z",
+  "updatedAt": "2026-12-31T10:05:00Z",
   "latest": {
     "free": {
-      "macos": "1.5.1",
+      "macos": "1.5.2",
       "windows": "1.5.2",
       "linux": "1.5.1"
     },
     "pro": {
-      "macos": "1.5.1",
+      "macos": "1.5.2",
       "windows": "1.5.2",
       "linux": "1.5.1"
     }
@@ -17,7 +17,7 @@
     {
       "version": "1.5.2",
       "publishedAt": "2026-12-31",
-      "title": "CeraPad (Win) 1.5.2",
+      "title": "CeraPad 1.5.2",
       "releaseUrl": "https://github.com/serbanghita/cerapad-releases/releases/tag/v1.5.2",
       "notes": [
         "Added dedicated handle rotation for basic shapes on the whiteboard.",
@@ -28,6 +28,11 @@
       ],
       "downloads": {
         "free": {
+          "macos": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.2/CeraPad-universal.dmg",
+            "sha256": "79d734152d13c2bdcd7a51e70609b9a09bbc2429fc2819686ee4a686c0610490",
+            "sizeBytes": 14892401
+          },
           "windows": {
             "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.2/CeraPad-x64.exe",
             "sha256": "97e90555b48944a6f1b65c58c154ccb9848bcafba0344e27c03dfdc103b739bb",
@@ -35,6 +40,11 @@
           }
         },
         "pro": {
+          "macos": {
+            "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.2/CeraPad-Pro-universal.dmg",
+            "sha256": "e47f4786346e9527d50fe16fa5bd23c6f603498092b88b10739eb22a70b2f320",
+            "sizeBytes": 15996560
+          },
           "windows": {
             "url": "https://github.com/serbanghita/cerapad-releases/releases/download/v1.5.2/CeraPad-Pro-x64.exe",
             "sha256": "50ceea5b432f2d7e96ba5c6d8d40468f7964783cd0284272b20cd6beb0dfa4b9",
